@@ -1,0 +1,1 @@
+Paginators are a key feature for web-based solutions, particularly for large sets of data.  Users want to be able to see the first page of items and then be able to page through the rest of the items, or filter the items and see the results, possibly also in pages.

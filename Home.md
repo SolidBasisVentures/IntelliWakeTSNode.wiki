@@ -6,7 +6,7 @@ This library is meant to be used on the server side.
 ## Paginator Calculations
 Paginators are a key feature for web-based solutions, particularly for large sets of data.  Users want to be able to see the first page of items and then be able to page through the rest of the items, or filter the items and see the results, possibly also in pages.
 
-For this type of action, see our section on 
+For this type of action, see our section on [[Paginator Calculations]]
 
 ## Command-Line-Interface (CLI) functions
 Simple promise-based keyboard single key input function:

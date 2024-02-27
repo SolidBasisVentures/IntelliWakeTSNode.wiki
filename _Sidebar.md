@@ -1,1 +1,3 @@
-Sidebar
+[[Home]]
+
+[[Paginator Calculations]]
