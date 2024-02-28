@@ -6,3 +6,10 @@ Features that are supported with these paginator utilities include:
 - **Search** - Sometimes the user wants to enter search criteria, and the results and number of pages adjusts appropriately
 - **Filters** - In order to make the back-end code as re-usable as possible, filters can be passed to it so that the results could be specific to certain screens.  For instance, the same pagination result could be per customer, or per state, or per some other value(s).
 - **Calculation for Page Numbers to Display** - With larger datasets, users may end up with 10's, 100's or even more pages.  In those instances, the list of page numbers a user has available to them might be limited.  For example, they might see page numbers like: 1, 2, 3, ..., 98, 99, 100., or if they were on page 50, they might see: 1, 2..., 49, 50, 51, ..., 99, 100.  This module has a routine to handle that.
+
+Note that there are modules from the [IntelliWakeTSFoundation](https://github.com/SolidBasisVentures/IntelliWakeTSFoundation/wiki) library needed to make this work.  The reason it is split between two libraries is that this library is primarily meant to be used on a back-end node server (to integrate with SQL databases).  The Foundation library provides utilities that work on both the front and backend.
+
+There are three steps to make this work:
+
+### Step 1: Client requests data from the server
+The first step is the client needs to place a request to the server, including what page the user is on, how many items to return on 1 page, plus search, filter and sort criteria. 
