@@ -19,8 +19,17 @@ This will be done by passing on object to the server with the following interfac
 For details on how to do this click here: [[Client Request]]
 
 ### Step 2: Server processes the request and returns the results
-The server process accepts the `IPaginatorRequest` object, then counts all rows that match the criteria(s) provided (search, active, filterValues), then retrieves all the records applicable to the page specified, and returns an `IPaginatorResponse`.
+The server will go through the following steps after accepting the `IPaginatorRequest` object:
+- **Count all available records in the database** - Available records means records that meet the `search`,  `active` and/or `filterValues` properties.
+- **Compute offsets and updated page number** - These are values that the database will use to pick up the correct records
+- **Retrieve rows for the correct offset and count** - Which will use the same where conditions for counting, but this time will only retrieve the rows necessary for the page being displayed.
+- **Return an `IPaginatorResponse`** - Which will contain the updated properties and returned rows
 
 One of the key features our process supports is handling the case where a user specifies a page beyond what is available.  So, if they request page 10, but there are only 5 pages, the results of this process will recompute for page 5 and send the appropriate results back to the client, along with an updated page number so the client can become aware of the change.
 
 For details on how to do this click here: [[Server Process]]
+
+### Step 3: Client displays the results
+Finally, you'll need to display the results and handle any page changes the user requests.
+
+For details on how to do this click here: [[Client Display]]

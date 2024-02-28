@@ -22,15 +22,14 @@ The following generics allow your application to provide some context about your
 ## Properties
 The properties sent to the server can be initiated with the `initialFilterSortPaginator` constant to set default values.  The values to be passed are as follows:
 
-| --- | --- | --- |
-| Property | Description | Default |
-| --- | --- | --- |
-| page | Current page requested by the user | 1 |
-| countPerPage | Number of items to group per page | 50 |
-| search | A search string to query the database with | '' |
-| sortColumns | An ISortColumn&lt;SORT&gt; object that tells the server how to sort the table | {...initialSortColumn, primarySort: ''} |
-| active | Show active (true), inactive (false) or all values (null) | true |
-| filterValues | How to filter the records before counting and retrieving them | {} |
+| Property     | Description                                                                   | Default                                 |
+| ------------ | ----------------------------------------------------------------------------- | --------------------------------------- |
+| page         | Current page requested by the user                                            | 1                                       |
+| countPerPage | Number of items to group per page                                             | 50                                      |
+| search       | A search string to query the database with                                    | ''                                      |
+| sortColumns  | An ISortColumn&lt;SORT&gt; object that tells the server how to sort the table | {...initialSortColumn, primarySort: ''} |
+| active       | Show active (true), inactive (false) or all values (null)                     | true                                    |
+| filterValues | How to filter the records before counting and retrieving them                 | {}                                      |
 
 Simplest example (without searching or filtering):
 ```

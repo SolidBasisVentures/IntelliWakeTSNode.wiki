@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Paginator/Paginator Utilities.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Paginator/Client Request.md",
+                "file": "Database Principles/PostgreSQL Database Principles.md",
                 "mode": "source",
                 "source": false
               }
@@ -56,7 +56,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Paginator/Server Process.md",
+                "file": "Database Principles/Typical Table Structure.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Paginator/Server Process.md",
+                "file": "Database Principles/PostgreSQL Database Principles.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +145,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Paginator/Server Process.md",
+                "file": "Database Principles/PostgreSQL Database Principles.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -168,7 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Paginator/Server Process.md"
+                "file": "Database Principles/PostgreSQL Database Principles.md"
               }
             }
           }
@@ -189,13 +189,17 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0e5f42ca453ce2f1",
+  "active": "c05b98969461d410",
   "lastOpenFiles": [
-    "Paginator/Client Request.md",
-    "Paginator/Server Process.md",
-    "Paginator/Paginator Utilities.md",
-    "Paginator",
+    "Database Principles/Typical Table Structure.md",
+    "Database Principles/PostgreSQL Database Principles.md",
     "_Sidebar.md",
-    "Home.md"
+    "Paginator/Server Process.md",
+    "Home.md",
+    "Paginator/Paginator Utilities.md",
+    "Paginator/Client Display.md",
+    "Database Principles",
+    "Paginator/Client Request.md",
+    "Paginator"
   ]
 }
