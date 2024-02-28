@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Paginator Calculations.md",
+                "file": "Paginator/Paginator Utilities.md",
                 "mode": "source",
                 "source": false
               }
@@ -98,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Paginator Calculations.md",
+                "file": "Paginator/Paginator Utilities.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Paginator Calculations.md",
+                "file": "Paginator/Paginator Utilities.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Paginator Calculations.md"
+                "file": "Paginator/Paginator Utilities.md"
               }
             }
           }
@@ -161,8 +161,9 @@
   },
   "active": "70d837457c298e7a",
   "lastOpenFiles": [
+    "Paginator",
     "_Sidebar.md",
     "Home.md",
-    "Paginator Calculations.md"
+    "Paginator/Paginator Utilities.md"
   ]
 }

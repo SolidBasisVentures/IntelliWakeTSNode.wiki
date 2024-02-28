@@ -1,3 +1,3 @@
 [[Home]]
 
-[[Paginator Calculations]]
+[[Paginator Utilities]]
