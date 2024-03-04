@@ -43,8 +43,7 @@
               }
             }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "9ba4869bd2679c4b",
@@ -56,7 +55,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Database Principles/Typical Table Structure.md",
+                "file": "Database Principles/Function Principles.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,7 +127,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +144,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -168,7 +167,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md"
+                "file": "Home.md"
               }
             }
           }
@@ -189,11 +188,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c05b98969461d410",
+  "active": "ba0eb11c74531e9e",
   "lastOpenFiles": [
-    "Database Principles/Typical Table Structure.md",
-    "Database Principles/PostgreSQL Database Principles.md",
     "_Sidebar.md",
+    "Database Principles/PostgreSQL Database Principles.md",
+    "Database Principles/Function Principles.md",
+    "Database Principles/Typical Table Structure.md",
     "Paginator/Server Process.md",
     "Home.md",
     "Paginator/Paginator Utilities.md",
