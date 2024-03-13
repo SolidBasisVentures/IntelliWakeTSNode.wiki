@@ -44,7 +44,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "9ba4869bd2679c4b",
@@ -56,7 +56,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Database Principles/Function Principles.md",
+                "file": "Database Principles/Typical Table Structure.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md",
+                "file": "Database Principles/Typical Table Structure.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +145,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md",
+                "file": "Database Principles/Typical Table Structure.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -168,7 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md"
+                "file": "Database Principles/Typical Table Structure.md"
               }
             }
           }
@@ -189,12 +189,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c05b98969461d410",
+  "active": "0e5f42ca453ce2f1",
   "lastOpenFiles": [
-    "Home.md",
+    "Database Principles/Function Principles.md",
     "_Sidebar.md",
     "Database Principles/PostgreSQL Database Principles.md",
-    "Database Principles/Function Principles.md",
+    "Home.md",
     "Database Principles/Typical Table Structure.md",
     "Paginator/Server Process.md",
     "Paginator/Paginator Utilities.md",

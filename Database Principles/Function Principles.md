@@ -21,7 +21,7 @@ END ;
 $$; 
 ```
 
-### Prefix with `func_`
+## Prefix with `func_`
 Prefixing with `func_` allows other system functions (that may be installed via packages) to be kept separate from your routines.
 
 ## Parameters prefix with `parm_`
