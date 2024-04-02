@@ -6,6 +6,7 @@
       {
         "id": "267efa398d6baad3",
         "type": "tabs",
+        "dimension": 42.74486094316808,
         "children": [
           {
             "id": "ba0eb11c74531e9e",
@@ -13,50 +14,38 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "PGSQL Database Operations/Table Verification.md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "70d837457c298e7a",
+            "id": "84485da9a46e4d9b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "PGSQL Database Operations/PGParams.md",
                 "mode": "source",
                 "source": false
               }
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "9ba4869bd2679c4b",
+        "type": "tabs",
+        "dimension": 57.25513905683193,
+        "children": [
           {
             "id": "c05b98969461d410",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Database Principles/PostgreSQL Database Principles.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "9ba4869bd2679c4b",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "0e5f42ca453ce2f1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Database Principles/Typical Table Structure.md",
+                "file": "PGSQL Database Operations/Auto-Increment Management.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,7 +117,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Database Principles/Typical Table Structure.md",
+                "file": "PGSQL Database Operations/Table Verification.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Database Principles/Typical Table Structure.md",
+                "file": "PGSQL Database Operations/Table Verification.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -168,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Database Principles/Typical Table Structure.md"
+                "file": "PGSQL Database Operations/Table Verification.md"
               }
             }
           }
@@ -189,18 +178,27 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0e5f42ca453ce2f1",
+  "active": "ba0eb11c74531e9e",
   "lastOpenFiles": [
-    "Database Principles/Function Principles.md",
-    "_Sidebar.md",
-    "Database Principles/PostgreSQL Database Principles.md",
+    "Untitled.canvas",
+    "PGSQL Database Operations/Table Verification.md",
+    "PGSQL Database Operations/PGSQL Overview.md",
+    "PGSQL Database Operations/PGParams.md",
+    "PGSQL Database Operations/Fetch & Execute Functionality.md",
+    "PGSQL Database Operations/Auto-Increment Management.md",
+    "PGSQL Database Operations/Alert Management.md",
     "Home.md",
+    "DB_MS_ALERT.md",
+    "_Sidebar.md",
+    "PGSQL Database Operations/Auto-Increment Managment.md",
+    "Database Principles/PostgreSQL Database Principles.md",
     "Database Principles/Typical Table Structure.md",
-    "Paginator/Server Process.md",
     "Paginator/Paginator Utilities.md",
-    "Paginator/Client Display.md",
-    "Database Principles",
     "Paginator/Client Request.md",
+    "Paginator/Client Display.md",
+    "Paginator/Server Process.md",
+    "Database Principles/Function Principles.md",
+    "Database Principles",
     "Paginator"
   ]
 }

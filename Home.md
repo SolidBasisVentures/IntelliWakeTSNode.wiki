@@ -22,3 +22,10 @@ Simple promise-based keyboard single key input function:
 const answer = await KeyboardKey('Are you doing OK (Y/N)?', ['Y', 'N'])
 console.log('Answer', answer)
 ```
+
+
+## PGSQL Database Operations
+
+Being able to interact and manipulate data is essential for data driven web-applications. Developers desire to be able to interact with this data swiftly, efficiently  and without errors. Doing this while allowing for complex data manipulation our library strikes a unique balance between an ORM and plain SQL. This approach allows developers to enjoy the best of both worlds: rapid development through high-level abstractions for CRUD (Create, Read, Update, Delete) operations, alongside the flexibility to dive into more intricate data manipulations as needed.
+
+[[PGSQL Overview]]
